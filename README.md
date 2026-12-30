@@ -1,18 +1,18 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4E3148,50:714B67,100:017E84&height=210&section=header&text=Nirav%20Rathod&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Odoo%2019%20Functional%20Certified%20%7C%20Project%20Manager%20%40%20CandidRoot%20Solutions&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Nirav Rathod banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4E3148,50:714B67,100:017E84&height=210&section=header&text=Nirav%20Rathod&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Odoo%20Functional%20Certified%20%7C%20Project%20Manager%20%40%20CandidRoot%20Solutions&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Nirav Rathod banner"/>
 </p>
 
 <!-- Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=017E84&center=true&vCenter=true&width=760&lines=Odoo+19+Functional+Certified;Project+Manager+%40+CandidRoot+Solutions+Pvt+Ltd;End-to-End+ERP+Delivery+%26+Accounting+Workflows;Active+OCA+19.0+Migration+Contributor" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=017E84&center=true&vCenter=true&width=760&lines=Odoo+Functional+Certified;Project+Manager+%40+CandidRoot+Solutions+Pvt+Ltd;End-to-End+ERP+Delivery+%26+Accounting+Workflows;Active+OCA+Open-Source+Contributor" alt="Typing SVG"/>
 </p>
 
 <!-- CTA / Identity Badges -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Odoo%2019-Functional%20Certified-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo 19 Functional Certified"/>
+  <img src="https://img.shields.io/badge/Odoo-Functional%20Certified-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo Functional Certified"/>
   <img src="https://img.shields.io/badge/Project%20Manager-CandidRoot%20Solutions-017E84?style=for-the-badge" alt="Project Manager at CandidRoot Solutions Pvt Ltd"/>
-  <a href="https://github.com/search?q=author%3Anirav-cr+type%3Apr&type=pullrequests"><img src="https://img.shields.io/badge/OCA%2019.0-10%20Open%20PRs-24292E?style=for-the-badge&logo=github&logoColor=white" alt="OCA 19.0 PRs"/></a>
+  <a href="https://github.com/search?q=author%3Anirav-cr+type%3Apr&type=pullrequests"><img src="https://img.shields.io/badge/OCA-10%20Open%20PRs-24292E?style=for-the-badge&logo=github&logoColor=white" alt="OCA Open PRs"/></a>
 </p>
 <p align="center">
   <a href="https://nirav-cr.github.io"><img src="https://img.shields.io/badge/Portfolio-nirav--cr.github.io-FEB820?style=for-the-badge&logo=firefoxbrowser&logoColor=black" alt="Portfolio"/></a>
@@ -28,7 +28,7 @@
 - 🎓 **Odoo 19 Functional Certified** — bridging business requirements, accounting compliance, and clean ERP architecture.
 - 🧭 **Project Manager** at **CandidRoot Solutions Pvt Ltd** (Ahmedabad, Gujarat, India) leading end-to-end Odoo implementations.
 - 📐 Focused on **requirements discovery, gap analysis, solution design, upgrade/migration governance, UAT, and go-live delivery**.
-- 🌍 Active **OCA (Odoo Community Association)** contributor — driving **Odoo 19.0** migrations across financial, server, and web addon repositories, plus upstream `odoo/odoo` bug triage.
+- 🌍 Active **OCA (Odoo Community Association)** contributor — driving module migrations across financial, server, and web addon repositories, plus upstream `odoo/odoo` bug triage.
 - 📬 Reach me at **[nirav.r@candidroot.com](mailto:nirav.r@candidroot.com)**.
 
 ---
@@ -37,14 +37,14 @@
 
 | 🧭 Delivery & Leadership | 🧩 Odoo Functional Expertise | ⚙️ Technical & Open Source |
 | :--- | :--- | :--- |
-| • End-to-End ERP Implementation<br>• Scope, Timeline & Risk Governance<br>• Stakeholder Alignment & UAT<br>• Version Migration Planning | • Accounting & Inventory Valuation<br>• Purchase & Procurement Flows<br>• Inventory, Sales & CRM<br>• Odoo 19 Accrual & Closing Design | • OCA 19.0 Module Migrations<br>• Upstream `odoo/odoo` Issue Triage<br>• Python, OWL / JS & XML Reviews<br>• CI / `pre-commit` & Automated Testing |
+| • End-to-End ERP Implementation<br>• Scope, Timeline & Risk Governance<br>• Stakeholder Alignment & UAT<br>• Version Migration Planning | • Accounting & Inventory Valuation<br>• Purchase & Procurement Flows<br>• Inventory, Sales & CRM<br>• Accrual & Closing Design | • OCA Module Migrations<br>• Upstream `odoo/odoo` Issue Triage<br>• Python, OWL / JS & XML Reviews<br>• CI / `pre-commit` & Automated Testing |
 
 ---
 
 ## 🛠️ ERP & Technology Ecosystem
 
 <p>
-  <img src="https://img.shields.io/badge/Odoo%2019-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo 19"/>
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo"/>
   <img src="https://img.shields.io/badge/Accounting%20%26%20Valuation-4E3148?style=for-the-badge" alt="Accounting and Valuation"/>
   <img src="https://img.shields.io/badge/Purchase%20%26%20Inventory-017E84?style=for-the-badge" alt="Purchase and Inventory"/>
   <img src="https://img.shields.io/badge/ERP%20Project%20Management-2C3E50?style=for-the-badge" alt="ERP Project Management"/>
@@ -61,7 +61,7 @@
 
 ## 🚀 Open-Source Contributions
 
-Live tracker of submitted **Odoo 19.0 OCA migrations** and **upstream Odoo** issue reporting:
+Live tracker of submitted **OCA module migrations** and **upstream Odoo** issue reporting:
 
 | Repository | Type | Count | Status |
 | :--- | :--- | :---: | :--- |
@@ -112,7 +112,7 @@ Live tracker of submitted **Odoo 19.0 OCA migrations** and **upstream Odoo** iss
   📸 <a href="https://instagram.com/rowdynirav">@rowdynirav</a> &nbsp;·&nbsp;
   📧 <a href="mailto:nirav.r@candidroot.com">nirav.r@candidroot.com</a>
   <br/><br/>
-  <b>Nirav Rathod</b> · Odoo 19 Functional Certified · Project Manager @ CandidRoot Solutions Pvt Ltd · Ahmedabad, Gujarat, India
+  <b>Nirav Rathod</b> · Odoo Functional Certified · Project Manager @ CandidRoot Solutions Pvt Ltd · Ahmedabad, Gujarat, India
 </p>
 
 <p align="center">
