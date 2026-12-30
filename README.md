@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4E3148,50:714B67,100:017E84&height=215&section=header&text=Nirav%20Rathod&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Project%20Manager%20%40%20CandidRoot%20Solutions%20%7C%207%2B%20Years%20in%20Odoo%20%26%20Agentic%20AI&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Nirav Rathod banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4E3148,50:714B67,100:017E84&height=215&section=header&text=Nirav%20Rathod&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Project%20Manager%20%40%20CandidRoot%20Solutions%20%7C%207%2B%20Years%20in%20Odoo%20and%20Agentic%20AI&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Nirav Rathod banner"/>
 </p>
 
 <!-- Typing Subtitle -->
@@ -38,12 +38,12 @@
 
 | Period | Role | Company | Location | Key Highlights |
 | :--- | :--- | :--- | :--- | :--- |
-| **Jun 2026 – Present** | Project Manager | **CandidRoot Solutions Pvt. Ltd** *(Odoo Silver Partner)* | Ahmedabad | End-to-end Odoo delivery, stakeholder & risk governance |
-| **May 2024 – Apr 2026** | Senior Software Engineer | **Wan Buffer Services** *(Odoo Partner)* | India · On-site | ERP team leadership, solution integration & AI automation |
-| **Oct 2023 – Apr 2024** | Senior Software Engineer | **Aktiv Software** | Ahmedabad · On-site | European B2B clients, Odoo apps, mentoring & community |
-| **Nov 2020 – Oct 2023** | Senior Software Engineer | **Areterix** | Ahmedabad · On-site | Odoo ERP/CRM & **Procounts ERP → Odoo** migration |
-| **Apr 2019 – Oct 2020** | Software Engineer | **Maniar Tyreworld** | Ahmedabad | Built **Procounts ERP** (Sales/Purchase/Stock/Accounting) & Chrome extensions |
-| **Dec 2017 – Mar 2018** | Junior Software Engineer *(Apprentice)* | **Acespritech Solutions Pvt Ltd** | Gandhinagar · On-site | Django `Freelancer` (Authorize.net) & dynamic Odoo HR module |
+| **Jun&nbsp;2026&nbsp;–&nbsp;Present** | Project Manager | **CandidRoot Solutions Pvt. Ltd** *(Odoo Silver Partner)* | Ahmedabad | End-to-end Odoo delivery, stakeholder & risk governance |
+| **May&nbsp;2024&nbsp;–&nbsp;Apr&nbsp;2026** | Senior Software Engineer | **Wan Buffer Services** *(Odoo Partner)* | India · On&#8209;site | ERP team leadership, solution integration & AI automation |
+| **Oct&nbsp;2023&nbsp;–&nbsp;Apr&nbsp;2024** | Senior Software Engineer | **Aktiv Software** | Ahmedabad · On&#8209;site | European B2B clients, Odoo apps, mentoring & community |
+| **Nov&nbsp;2020&nbsp;–&nbsp;Oct&nbsp;2023** | Senior Software Engineer | **Areterix** | Ahmedabad · On&#8209;site | Odoo ERP/CRM & **Procounts ERP → Odoo** migration |
+| **Apr&nbsp;2019&nbsp;–&nbsp;Oct&nbsp;2020** | Software Engineer | **Maniar Tyreworld** | Ahmedabad | Built **Procounts ERP** (Sales/Purchase/Stock/Accounting) & Chrome extensions |
+| **Dec&nbsp;2017&nbsp;–&nbsp;Mar&nbsp;2018** | Junior Software Engineer *(Apprentice)* | **Acespritech Solutions Pvt Ltd** | Gandhinagar · On&#8209;site | Django `Freelancer` (Authorize.net) & dynamic Odoo HR module |
 
 ---
 
