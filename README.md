@@ -15,7 +15,8 @@
   <a href="https://github.com/search?q=author%3Anirav-cr+type%3Apr&type=pullrequests"><img src="https://img.shields.io/badge/OCA%2019.0-10%20Open%20PRs-24292E?style=for-the-badge&logo=github&logoColor=white" alt="OCA 19.0 PRs"/></a>
 </p>
 <p align="center">
-  <a href="https://in.linkedin.com/in/nirav-rathod-10ab5612b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://nirav-cr.github.io"><img src="https://img.shields.io/badge/Portfolio-nirav--cr.github.io-FEB820?style=for-the-badge&logo=firefoxbrowser&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/nirav-rathod-10ab5612b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://instagram.com/rowdynirav"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:nirav.r@candidroot.com"><img src="https://img.shields.io/badge/Email-nirav.r%40candidroot.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Nirav Rathod"/></a>
 </p>
@@ -106,7 +107,8 @@ Live tracker of submitted **Odoo 19.0 OCA migrations** and **upstream Odoo** iss
 
 <!-- Footer -->
 <p align="center">
-  💼 <a href="https://in.linkedin.com/in/nirav-rathod-10ab5612b">in/nirav-rathod-10ab5612b</a> &nbsp;·&nbsp;
+  🌐 <a href="https://nirav-cr.github.io">nirav-cr.github.io</a> &nbsp;·&nbsp;
+  💼 <a href="https://www.linkedin.com/in/nirav-rathod-10ab5612b">in/nirav-rathod-10ab5612b</a> &nbsp;·&nbsp;
   📸 <a href="https://instagram.com/rowdynirav">@rowdynirav</a> &nbsp;·&nbsp;
   📧 <a href="mailto:nirav.r@candidroot.com">nirav.r@candidroot.com</a>
   <br/><br/>
